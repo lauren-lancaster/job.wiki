@@ -6,13 +6,13 @@
 
 ### Document 
 
-> **[Collection] Users** 
+**[Collection] Users** 
 * id: integer 
 * name: string 
-* role: string 
-> > **[Sub-Collection] User_Skillset**
+* role: string
+**[Sub-Collection] User_Skillset**
 * skill: array
-> > **[Sub-Collection} Jobs**
+**[Sub-Collection} Jobs**
 * id: integer
 * title: string
 * company: string
@@ -22,9 +22,9 @@
 * user_notes: string
 * liked: boolean
 * status: string
-> > > **[Sub-Collection] Job_Skillset**
+**[Sub-Collection] Job_Skillset**
 * skill: array
-> > > **[Sub-Collection] Job_Contact**
+**[Sub-Collection] Job_Contact**
 * job_listing: string
 * hiring_manager: string
 * email: string
