@@ -12,7 +12,7 @@
 > * role: string
 > * **[Sub-Collection] User_Skillset**
 > > * skill: array
-> * **[Sub-Collection} Jobs**
+> * **[Sub-Collection] Jobs**
 > > * id: integer
 > > * title: string
 > > * company: string
