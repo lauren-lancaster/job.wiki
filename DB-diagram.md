@@ -4,12 +4,12 @@
 
 
 
-### Document /n
+### Document 
 
-**[Collection] Users** /n
-> id: integer /n
-> name: string /n
-> role: string /n
+**[Collection] Users** 
+> id: integer 
+> name: string 
+> role: string 
 > **[Sub-Collection] User_Skillset**
 > > skill: array
 > **[Sub-Collection} Jobs**
