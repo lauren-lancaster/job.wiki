@@ -22,9 +22,9 @@
 > > * user_notes: string
 > > * liked: boolean
 > > * status: string
-> > **[Sub-Collection] Job_Skillset**
+> > * **[Sub-Collection] Job_Skillset**
 > > > * skill: array
-> > **[Sub-Collection] Job_Contact**
+> > * **[Sub-Collection] Job_Contact**
 > > > * job_listing: string
 > > > * hiring_manager: string
 > > > * email: string
