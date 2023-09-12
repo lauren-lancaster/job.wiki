@@ -10,8 +10,8 @@
 * id: integer 
 * name: string 
 * role: string
-**[Sub-Collection] User_Skillset**
-* skill: array
+* **[Sub-Collection] User_Skillset**
+> * skill: array
 **[Sub-Collection} Jobs**
 * id: integer
 * title: string
