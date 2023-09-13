@@ -1,6 +1,7 @@
 
 
-![job](https://github.com/lauren-lancaster/job/assets/128330634/32570fef-9861-4137-b6f4-58ce3a1ee150)
+![job](https://github.com/lauren-lancaster/job/assets/128330634/7dc817b4-b247-49b5-9e37-c22dceaa4bb9)
+
 
 
 
